@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Grønne Hjerter",
+  "short_name": "Grønne Hjerter",
+  "description": "Find, giv, byt og genbrug.",
+  "lang": "da",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F2E8",
+  "theme_color": "#103E2F",
+  "icons": [
+    {
+      "src": "assets/logo/Gronne-Hjerter-original.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

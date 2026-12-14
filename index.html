@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#103E2F">
+<title>Grønne Hjerter</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/app.js" defer></script>
+<link rel="stylesheet" href="css/components.css">
+<script src="js/community.js" defer></script>
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/polish.css">
+<script src="js/navigation.js" defer></script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/logo/Gronne-Hjerter-original.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Grønne Hjerter">
+<script src="js/pwa.js" defer></script>
+</head>
+<body>
+<header>
+<img class="brand-logo"
+src="assets/logo/Gronne-Hjerter-original.png"
+alt="Grønne Hjerter – Giv glæden videre">
+</header>
+
+<main id="content" tabindex="-1">
+<h2>Find, giv og genbrug</h2>
+
+<div class="categories">
+<button data-page="Efterlyses">
+<strong>Efterlyses</strong>
+<span>Jeg søger noget</span>
+</button>
+<button data-page="Gratis">
+<strong>Gratis</strong>
+<span>Giv noget videre</span>
+</button>
+<button data-page="Kan reddes">
+<strong>Kan reddes</strong>
+<span>Giv ting nyt liv</span>
+</button>
+<button data-page="Bytte">
+<strong>Bytte</strong>
+<span>Byt uden penge</span>
+</button>
+</div>
+
+<h2>Mine ting</h2>
+<button class="wide" data-page="Mine ting">
+Orden i dine ting →
+</button>
+
+<h2>Lokale fællesskaber</h2>
+<button class="wide" data-page="Lokale fællesskaber">
+Mine fællesskaber →
+</button>
+<button class="wide" data-page="Lån og udlån">
+Lån og udlån →
+</button>
+<button class="wide" data-page="Fælles projekter">
+Fælles projekter →
+</button>
+<button class="wide" data-page="Reparation">
+Reparation →
+</button>
+<button class="wide" data-page="Fælles hjælp">
+Fælles hjælp →
+</button>
+
+<p class="demo">Testversion · Ingen betaling</p>
+</main>
+
+<nav aria-label="Hovedmenu">
+<button data-page="Opdag" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4z"/></svg>Opdag</button>
+<button data-page="Søg"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>Søg</button>
+<button data-page="Giv"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Giv</button>
+<button data-page="Favoritter"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5c-3-3-7-1-8 2-1-3-5-5-8-2-5 5 3 12 8 15 5-3 13-10 8-15z"/></svg>Favoritter</button>
+<button data-page="Profil"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>Profil</button>
+</nav>
+</body>
+</html>
