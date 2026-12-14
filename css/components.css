@@ -1,0 +1,50 @@
+main {
+  min-height: 0;
+}
+header, nav {
+  flex-shrink: 0;
+}
+.listing {
+  background: white;
+  border: 1px solid #CCD8CC;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+.listing h3 {
+  margin: 8px 0;
+}
+.listing small {
+  font-weight: 600;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin: 16px 0 6px;
+}
+input, textarea, select {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  font: inherit;
+  color: #103E2F;
+  background: white;
+  border: 1px solid #638F35;
+  border-radius: 8px;
+}
+textarea {
+  min-height: 110px;
+}
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #103E2F;
+  outline-offset: 2px;
+}
+.primary {
+  background: #103E2F;
+  color: white;
+  width: 100%;
+  margin-top: 20px;
+}

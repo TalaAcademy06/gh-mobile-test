@@ -1,0 +1,33 @@
+header, nav {
+  position: relative;
+  z-index: 10;
+}
+main {
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.categories {
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #638F35 transparent;
+}
+.categories button {
+  scroll-snap-align: start;
+}
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+button:active {
+  background-color: #E8EFE5;
+}
+nav button[aria-current="page"] {
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
